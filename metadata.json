@@ -1,0 +1,5 @@
+{
+  "name": "Aegis Health AI",
+  "description": "Production-ready AI health prediction system providing disease analysis, probability scores, and precaution suggestions based on symptoms.",
+  "requestFramePermissions": []
+}
